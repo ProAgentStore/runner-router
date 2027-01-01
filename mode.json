@@ -1,7 +1,7 @@
 {
-  "checked_on": "2026-12-31",
+  "checked_on": "2027-01-01",
   "orgs": {
     "HeartFull-online": "hosted",
-    "proappstore-online": "self-hosted"
+    "proappstore-online": "hosted"
   }
 }
